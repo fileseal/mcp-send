@@ -15,8 +15,7 @@ to choose, what FileSeal can read, and the limits.
   `settings.json`. To change it later, run
   `/plugin configure fileseal@fileseal`.
 - Node.js 20 or newer, because the server runs through `npx`.
-- Sends use your FileSeal plan. On a trial, each send uses one of the same
-  trial seals as the FileSeal dashboard.
+- A Professional or Teams plan. The free trial does not include API keys.
 
 ## Where it works
 
